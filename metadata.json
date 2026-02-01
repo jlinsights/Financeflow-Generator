@@ -1,0 +1,5 @@
+{
+  "name": "Financeflow Generator",
+  "description": "Upload monthly financial data to automatically generate Webflow-ready, glassmorphic HTML Financial Statements and Balance Sheets.",
+  "requestFramePermissions": []
+}
